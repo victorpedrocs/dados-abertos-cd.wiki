@@ -1,5 +1,3 @@
-#Fontes
-
 A fonte dos dados utilizados neste projeto estão no link: http://www2.camara.leg.br/transparencia/cota-para-exercicio-da-atividade-parlamentar/dados-abertos-cota-parlamentar
 
 A explicação para o formato dos arquivos XML está neste link: http://www2.camara.leg.br/transparencia/cota-para-exercicio-da-atividade-parlamentar/explicacoes-sobre-o-formato-dos-arquivos-xml
